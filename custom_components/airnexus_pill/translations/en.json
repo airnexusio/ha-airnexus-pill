@@ -1,0 +1,133 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "AirNexus Pill",
+        "description": "Enter the Pill's IP address. It must be on the same network as Home Assistant.",
+        "data": {
+          "host": "Host",
+          "port": "Port"
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "AirNexus Pill found",
+        "description": "Add the Pill {name} at {host}?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Could not reach the Pill. Check the address and that it is on Wi-Fi.",
+      "not_a_pill": "That device answered but it is not an AirNexus Pill."
+    },
+    "abort": {
+      "already_configured": "This Pill is already set up.",
+      "not_a_pill": "Not an AirNexus Pill."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Room temperature",
+        "description": "Optional: pick a Home Assistant temperature sensor in the room. The Pill then controls the split to that reading instead of the unit's own return air sensor. Clear it to hand control back to the Pill's previous source.",
+        "data": {
+          "room_sensor": "Room temperature sensor"
+        }
+      }
+    }
+  },
+  "entity": {
+    "climate": {
+      "pill": {
+        "state_attributes": {
+          "fan_mode": {
+            "state": {
+              "auto": "Auto",
+              "quiet": "Quiet",
+              "1": "Speed 1",
+              "2": "Speed 2",
+              "3": "Speed 3",
+              "4": "Speed 4"
+            }
+          },
+          "swing_mode": {
+            "state": {
+              "auto": "Auto",
+              "1": "Position 1 (top)",
+              "2": "Position 2",
+              "3": "Position 3",
+              "4": "Position 4",
+              "5": "Position 5 (bottom)",
+              "swing": "Swing"
+            }
+          },
+          "swing_horizontal_mode": {
+            "state": {
+              "far_left": "Far left",
+              "left": "Left",
+              "centre": "Centre",
+              "right": "Right",
+              "far_right": "Far right",
+              "split": "Split",
+              "swing": "Swing"
+            }
+          }
+        }
+      }
+    },
+    "sensor": {
+      "room_temperature": {
+        "name": "Unit room temperature"
+      },
+      "outdoor_temperature": {
+        "name": "Outdoor temperature"
+      },
+      "supply_air_temperature": {
+        "name": "Supply air temperature"
+      },
+      "return_air_temperature": {
+        "name": "Return air temperature"
+      },
+      "coil_in_temperature": {
+        "name": "Coil in temperature"
+      },
+      "coil_out_temperature": {
+        "name": "Coil out temperature"
+      },
+      "unit_coil_temperature": {
+        "name": "Unit coil temperature"
+      },
+      "control_temperature": {
+        "name": "Control temperature"
+      },
+      "compressor_frequency": {
+        "name": "Compressor frequency"
+      },
+      "runtime": {
+        "name": "Run time"
+      },
+      "error_code": {
+        "name": "Error code"
+      },
+      "wifi_signal": {
+        "name": "Wi-Fi signal"
+      },
+      "supply_voltage": {
+        "name": "Supply voltage"
+      },
+      "remote_sensor_temperature": {
+        "name": "Room probe temperature"
+      }
+    },
+    "binary_sensor": {
+      "fault": {
+        "name": "Fault"
+      },
+      "running": {
+        "name": "Running"
+      },
+      "unit_link": {
+        "name": "Unit link"
+      }
+    }
+  }
+}
