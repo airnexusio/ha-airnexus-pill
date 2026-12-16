@@ -20,7 +20,8 @@ straight over the LAN (HTTP port 1880); no cloud account is needed.
 [![Open this repository in the Home Assistant Marketplace](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=airnexusio&repository=ha-airnexus-pill&category=integration)
 
 1. Press the button above and confirm. It opens the AirNexus Pill page in your own Home Assistant
-   (Settings, Marketplace). Download it there.
+   (Settings, Marketplace). The first time, Home Assistant asks for the address of your Home
+   Assistant and for a free GitHub account (you enter a short code on github.com). Then download it.
 2. Restart Home Assistant.
 3. The Pill is found on the network by itself (Settings, Devices and services, Discovered).
    Otherwise add the integration "AirNexus Pill" and enter the Pill's IP address.
